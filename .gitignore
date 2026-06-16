@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+riwayat_karir.txt
+replit_export/
